@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Subjects</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+<header>
+  <h1>Subjects</h1>
+  <nav>
+    <a href="/static/home.html">Home</a>
+    <a href="/static/students.html">Students</a>
+    <a href="/static/marks.html">Marks</a>
+    <a href="/static/attendance.html">Attendance</a>
+    <a href="#" id="logout">Logout</a>
+  </nav>
+</header>
+<main>
+  <section class="card">
+    <h2>Add / Update Subject</h2>
+    <div id="subject-alert" class="alert" style="display:none;"></div>
+    <input type="hidden" id="subject-id">
+    <label for="subject-name">Name</label>
+    <input id="subject-name" type="text">
+    <label for="subject-teacher">Teacher</label>
+    <input id="subject-teacher" type="text">
+    <button id="subject-save">Save</button>
+    <button id="subject-reset" type="button">Reset</button>
+  </section>
+  <section class="card table-wrapper">
+    <h2>Subjects</h2>
+    <table>
+      <thead>
+      <tr><th>Name</th><th>Teacher</th><th>Actions</th></tr>
+      </thead>
+      <tbody id="subjects-body"></tbody>
+    </table>
+  </section>
+</main>
+<script src="/static/js/subjects.js"></script>
+</body>
+</html>

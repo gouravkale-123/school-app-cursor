@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Students</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+<header>
+  <h1>Students</h1>
+  <nav>
+    <a href="/static/home.html">Home</a>
+    <a href="/static/subjects.html">Subjects</a>
+    <a href="/static/marks.html">Marks</a>
+    <a href="/static/attendance.html">Attendance</a>
+    <a href="#" id="logout">Logout</a>
+  </nav>
+</header>
+<main>
+  <section class="card">
+    <h2>Add / Update Student</h2>
+    <div id="student-alert" class="alert" style="display:none;"></div>
+    <input type="hidden" id="student-id">
+    <label for="student-name">Name</label>
+    <input id="student-name" type="text" placeholder="Jane Doe">
+    <label for="student-age">Age</label>
+    <input id="student-age" type="number" min="3" max="20">
+    <label for="student-grade">Grade</label>
+    <input id="student-grade" type="text" placeholder="10">
+    <button id="student-save">Save</button>
+    <button id="student-reset" type="button">Reset</button>
+  </section>
+  <section class="card table-wrapper">
+    <h2>Student List</h2>
+    <table>
+      <thead>
+      <tr><th>Name</th><th>Age</th><th>Grade</th><th>Actions</th></tr>
+      </thead>
+      <tbody id="students-body"></tbody>
+    </table>
+  </section>
+</main>
+<script src="/static/js/students.js"></script>
+</body>
+</html>

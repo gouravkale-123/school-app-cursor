@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Attendance</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+<header>
+  <h1>Attendance</h1>
+  <nav>
+    <a href="/static/home.html">Home</a>
+    <a href="/static/students.html">Students</a>
+    <a href="/static/subjects.html">Subjects</a>
+    <a href="/static/marks.html">Marks</a>
+    <a href="#" id="logout">Logout</a>
+  </nav>
+</header>
+<main>
+  <section class="card">
+    <h2>Add / Update Attendance</h2>
+    <div id="attendance-alert" class="alert" style="display:none;"></div>
+    <input type="hidden" id="attendance-id">
+    <label for="attendance-student">Student</label>
+    <select id="attendance-student"></select>
+    <label for="attendance-date">Date</label>
+    <input id="attendance-date" type="date">
+    <label for="attendance-status">Status</label>
+    <select id="attendance-status">
+      <option value="Present">Present</option>
+      <option value="Absent">Absent</option>
+    </select>
+    <button id="attendance-save">Save</button>
+    <button id="attendance-reset" type="button">Reset</button>
+  </section>
+  <section class="card table-wrapper">
+    <h2>Attendance Records</h2>
+    <table>
+      <thead>
+      <tr><th>Date</th><th>Student</th><th>Status</th><th>Actions</th></tr>
+      </thead>
+      <tbody id="attendance-body"></tbody>
+    </table>
+  </section>
+</main>
+<script src="/static/js/attendance.js"></script>
+</body>
+</html>

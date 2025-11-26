@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Marks</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+<header>
+  <h1>Marks</h1>
+  <nav>
+    <a href="/static/home.html">Home</a>
+    <a href="/static/students.html">Students</a>
+    <a href="/static/subjects.html">Subjects</a>
+    <a href="/static/attendance.html">Attendance</a>
+    <a href="#" id="logout">Logout</a>
+  </nav>
+</header>
+<main>
+  <section class="card">
+    <h2>Add / Update Marks</h2>
+    <div id="marks-alert" class="alert" style="display:none;"></div>
+    <input type="hidden" id="marks-id">
+    <label for="marks-student">Student</label>
+    <select id="marks-student"></select>
+    <label for="marks-subject">Subject</label>
+    <select id="marks-subject"></select>
+    <label for="marks-value">Marks</label>
+    <input id="marks-value" type="number" min="0" max="100">
+    <button id="marks-save">Save</button>
+    <button id="marks-reset" type="button">Reset</button>
+  </section>
+  <section class="card table-wrapper">
+    <h2>Marks List</h2>
+    <table>
+      <thead>
+      <tr><th>Student</th><th>Subject</th><th>Marks</th><th>Actions</th></tr>
+      </thead>
+      <tbody id="marks-body"></tbody>
+    </table>
+  </section>
+</main>
+<script src="/static/js/marks.js"></script>
+</body>
+</html>
